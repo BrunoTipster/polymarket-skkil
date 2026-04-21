@@ -1,0 +1,16 @@
+# Dependências mínimas para o bot Polymarket
+
+# Cliente Polymarket
+py-clob-client>=0.18.0
+
+# Configuração
+python-dotenv>=1.0.0
+
+# HTTP requests
+requests>=2.31.0
+
+# Web3 (para autenticação)
+web3>=6.0.0
+
+# Cálculos estatísticos
+scipy>=1.10.0

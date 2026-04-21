@@ -1,0 +1,117 @@
+═══════════════════════════════════════════════════════════════
+🚀 COMANDOS PARA ENVIAR PARA GITHUB
+═══════════════════════════════════════════════════════════════
+
+📋 PASSO A PASSO:
+
+1️⃣ CRIAR REPOSITÓRIO NO GITHUB
+   - Acesse: https://github.com/new
+   - Nome: polymarket-bot-skill-ia
+   - Visibilidade: Private (recomendado)
+   - NÃO inicializar com README
+   - Criar repositório
+
+2️⃣ EXECUTAR COMANDOS (na pasta skill_ia):
+
+# Adicionar todos os arquivos
+git add .
+
+# Primeiro commit
+git commit -m "🎉 Initial commit: Bot Polymarket automatizado"
+
+# Conectar com GitHub (SUBSTITUIR SEU_USUARIO)
+git remote add origin https://github.com/SEU_USUARIO/polymarket-bot-skill-ia.git
+
+# Enviar para GitHub
+git branch -M main
+git push -u origin main
+
+═══════════════════════════════════════════════════════════════
+
+✅ VERIFICAR ANTES DE PUSH:
+
+# Ver o que será enviado
+git status
+
+# Verificar se .env está ignorado (deve retornar: .env)
+git check-ignore .env
+
+# Listar arquivos que serão enviados (NÃO deve ter .env)
+git ls-files
+
+═══════════════════════════════════════════════════════════════
+
+🔒 SEGURANÇA:
+
+NUNCA commitar:
+❌ .env (credenciais reais)
+❌ .poly_creds.json (credenciais L2)
+❌ logs/ (dados pessoais)
+❌ chaves/ (chaves privadas)
+
+SEMPRE commitar:
+✅ .env.example (template)
+✅ .gitignore (proteção)
+✅ README.md (documentação)
+✅ Código fonte (.py)
+
+═══════════════════════════════════════════════════════════════
+
+📦 ARQUIVOS QUE SERÃO ENVIADOS (16 arquivos):
+
+1. .gitignore
+2. .env.example
+3. README.md
+4. GUIA_AUTOMACAO_BOT.md
+5. DEPLOY_GITHUB.md
+6. RESUMO_FINAL.md
+7. COMANDOS_GITHUB.txt
+8. requirements_minimal.txt
+9. config_bot.py
+10. authenticator.py
+11. weather_api.py
+12. market_detector.py
+13. edge_calculator.py
+14. order_executor.py
+15. risk_control.py
+16. telegram_alerts.py
+17. bot_main.py
+
+═══════════════════════════════════════════════════════════════
+
+🔄 ATUALIZAÇÕES FUTURAS:
+
+# Fazer mudanças
+# ... editar arquivos ...
+
+# Adicionar mudanças
+git add .
+
+# Commit
+git commit -m "✨ Descrição da mudança"
+
+# Enviar
+git push
+
+═══════════════════════════════════════════════════════════════
+
+🆘 PROBLEMAS COMUNS:
+
+❌ "Permission denied (publickey)"
+   → Configurar SSH key no GitHub
+   → Ou usar HTTPS com token
+
+❌ "Large files detected"
+   → Adicionar ao .gitignore
+   → Remover com: git rm --cached arquivo
+
+❌ "Merge conflict"
+   → Resolver conflitos manualmente
+   → git add . && git commit
+
+═══════════════════════════════════════════════════════════════
+
+📚 DOCUMENTAÇÃO COMPLETA:
+   → Leia DEPLOY_GITHUB.md para detalhes
+
+═══════════════════════════════════════════════════════════════
